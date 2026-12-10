@@ -11,3 +11,4 @@ logs/
 
 # regressionlogs folders (root and any subfolder)
 regressionlogs/
+.env
