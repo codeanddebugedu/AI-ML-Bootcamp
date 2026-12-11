@@ -1,0 +1,1 @@
+{"app":{"name":"ShopKart","version":"2.1"},"paths":{"/orders":{"get":{"summary":"List orders","params":["page","limit"]}},"/orders/{id}":{"get":{"summary":"Get one order"},"delete":{"summary":"Cancel an order"}},"/products":{"get":{"summary":"List products","params":["category","sort"]}}}}

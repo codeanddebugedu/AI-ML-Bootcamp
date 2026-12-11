@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+python-dotenv
+langchain-text-splitters
+langchain-pymupdf4llm
+beautifulsoup4
+requests
+arxiv
+wikipedia-api
+ipykernel
+langchain_community
