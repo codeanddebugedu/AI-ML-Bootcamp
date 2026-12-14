@@ -1,0 +1,1009 @@
+INDIA'S JOURNEY TO SPACE: A TALK FOR STUDENTS
+
+PART 1: WELCOME
+
+Dear students, today I want to talk about how India learned
+to reach for the sky. Seventy years ago, very few people
+believed that a young nation with limited money could build
+its own rockets. Today our scientists launch satellites for
+many countries, and the whole world watches when an Indian
+mission lifts off from Sriharikota.
+
+This is a long story, so make yourselves comfortable. It is
+a story of rockets and satellites, but it is really a story
+about people. It is about teachers, engineers, technicians,
+drivers and dreamers who refused to believe that some things
+were only for rich countries.
+
+As I tell this story, I want you to keep one question in
+mind. Why did a poor country, which was still struggling to
+feed its people, decide to spend money on space? By the end
+of this talk I hope you will see that space was never a
+luxury for India. It was a tool to solve problems on the
+ground.
+
+PART 2: THE DREAM BEGINS
+
+The story began with a small team in Thumba, near
+Thiruvananthapuram. In 1963 they launched a sounding rocket
+whose parts were carried to the launch pad on a bicycle. The
+equipment was simple, but the dream was large. Dr Vikram
+Sarabhai believed that space technology should solve the
+problems of ordinary people, not just win prestige.
+
+Vikram Sarabhai was born in 1919 in Ahmedabad into a family
+of industrialists. He studied at Cambridge and returned to
+India to do research on cosmic rays. In 1947, the year India
+became independent, he founded the Physical Research
+Laboratory in Ahmedabad. Many people call this laboratory
+the cradle of India's space programme.
+
+Sarabhai was not working alone. Dr Homi Jehangir Bhabha, the
+father of India's nuclear programme, supported him strongly.
+In 1962 the government formed the Indian National Committee
+for Space Research, known as INCOSPAR, with Sarabhai as its
+chairman. This small committee was the seed from which our
+national space agency would later grow.
+
+Why Thumba? It is a fishing village near the coast of
+Kerala, and it lies very close to the magnetic equator of
+the Earth. Scientists all over the world wanted to study the
+upper atmosphere above the magnetic equator, so it was the
+perfect place for a rocket launching station.
+
+There was a problem. The land at Thumba had a church, the St
+Mary Magdalene Church, and the homes of many fishermen.
+Sarabhai went to meet the local bishop and explained the
+project. The bishop spoke to his people, and the community
+agreed to give their land for the work of science. The
+church became the first office and workshop of the rocket
+station.
+
+Imagine the scene. The prayer hall became a laboratory. The
+bishop's house became the office of the scientists. There
+was no proper building, no canteen, and no air conditioning.
+Young engineers in their twenties assembled rocket parts on
+tables, and sometimes on the floor. Today that church is a
+space museum that you can visit.
+
+On 21 November 1963, the first rocket rose into the sky from
+Thumba. It was a small American rocket called Nike-Apache,
+given by NASA. It carried a payload from France to study the
+winds in the upper atmosphere. It flew for only a few
+minutes, but it marked the birth of rocket science in India.
+
+Among the young engineers at Thumba was a man named A P J
+Abdul Kalam. Years later he would become famous as the
+Missile Man of India and as the President of our country. In
+those days he was just one member of a small team, cycling
+around the site and learning everything he could.
+
+PART 3: BUILDING ISRO
+
+As the work grew, the country needed a proper organisation.
+On 15 August 1969, on Independence Day, the Indian Space
+Research Organisation was formed. Everyone knows it by its
+short name, ISRO. In 1972 the government created a separate
+Department of Space to support it.
+
+Sarabhai had a clear vision. In one of his famous statements
+he said that India must be second to none in the use of
+advanced technology to solve the real problems of people. He
+did not want India to compete with rich countries in
+prestige missions. He wanted satellites for education,
+weather, communication and farming.
+
+Sadly, Vikram Sarabhai died suddenly on 30 December 1971, at
+the age of only 52. The space centre at Thumba was renamed
+the Vikram Sarabhai Space Centre in his honour. Even today,
+it is the place where most of India's rockets are designed.
+
+After Sarabhai, Professor Satish Dhawan led ISRO from 1972
+to 1984. Dhawan was a brilliant scientist who studied the
+flow of air over wings, and he was also a wonderful leader.
+He believed in giving young people responsibility and in
+protecting them when things went wrong. We will hear more
+about him soon.
+
+India also needed a bigger launch site. Thumba was too small
+and too close to the city for large rockets. Scientists
+chose Sriharikota, an island on the coast of Andhra Pradesh.
+It is close to the equator, which gives rockets an extra
+push from the spin of the Earth, and rockets can fly east
+over the sea safely.
+
+Today Sriharikota is home to the Satish Dhawan Space Centre,
+named after Professor Dhawan. Almost every big Indian
+mission, from Mangalyaan to Chandrayaan-3, has lifted off
+from there. If you ever get the chance, go and watch a
+launch from the viewing gallery. It is an experience you
+will never forget.
+
+PART 4: THE FIRST SATELLITES
+
+A rocket is only half the story. A rocket is like a truck,
+and the satellite is the package it carries. India's first
+satellite was called Aryabhata, named after the great Indian
+mathematician and astronomer who lived about fifteen hundred
+years ago.
+
+Aryabhata was built by Indian engineers in a few industrial
+sheds in Bengaluru. India did not yet have a rocket powerful
+enough to put it into orbit, so it was launched by the
+Soviet Union on 19 April 1975. It weighed about 360
+kilograms and was designed to study X-rays from space, the
+Sun and the upper atmosphere.
+
+The satellite developed a power problem after a few days,
+but the experience was priceless. Our engineers had learned
+how to design, build, test and control a satellite. The
+picture of Aryabhata was printed on the two rupee note, and
+an entire generation of children grew up seeing it in their
+pockets.
+
+Next came the Bhaskara satellites, launched in 1979 and
+1981, also with Soviet help. These were India's first
+experimental Earth observation satellites. They took
+pictures of our land and oceans and taught our scientists
+how to read the Earth from space.
+
+In 1981 India launched APPLE, its first experimental
+communication satellite, on a European Ariane rocket. There
+is a famous photograph of APPLE being carried on a bullock
+cart during testing. Some people laughed at that picture.
+Our engineers simply used whatever was available, because a
+bullock cart has no metal parts to disturb the antenna
+tests.
+
+That photograph teaches us something important. You do not
+need perfect facilities to begin. You need clear thinking
+and the courage to start with what you have. The same
+country that once moved a satellite on a bullock cart now
+sends spacecraft to the Moon and Mars.
+
+PART 5: TELEVISION FOR THE VILLAGES
+
+One of the most remarkable experiments in our history
+happened in 1975 and 1976. It was called SITE, the Satellite
+Instructional Television Experiment. India borrowed an
+American satellite for one year and used it to beam
+television programmes directly to villages.
+
+About 2,400 villages in six states received community
+television sets. Every evening villagers gathered around one
+screen. For many of them, it was the first time they had
+ever seen television. The programmes were not entertainment
+alone. They taught farming methods, health care, family
+planning and basic science.
+
+Teachers in remote schools received training through the
+same satellite. Children who had never seen a city watched
+lessons in their own language. Many experts from other
+countries came to study SITE, because no country had ever
+used a satellite for education on this scale.
+
+SITE proved that Sarabhai's dream was practical. A satellite
+in the sky could reach a village where there was no road, no
+college and no hospital. This idea shaped the next big step
+for ISRO, a series of satellites made for the needs of
+India.
+
+PART 6: LEARNING FROM FAILURE
+
+Now let me tell you about the most important lesson ISRO
+ever learned. India wanted its own rocket to launch its own
+satellites. This rocket was called SLV-3, the Satellite
+Launch Vehicle. The project director was the young A P J
+Abdul Kalam.
+
+On 10 August 1979, SLV-3 lifted off from Sriharikota for the
+first time. Everyone held their breath. A few minutes later,
+the rocket failed and fell into the Bay of Bengal. Years of
+work were lost in a moment. Kalam was heartbroken, and the
+press was waiting for an explanation.
+
+Professor Satish Dhawan, the chairman of ISRO, went to the
+press conference himself. He told the journalists that the
+failure was his responsibility as the leader. He protected
+his team. He did not blame Kalam or the young engineers. He
+promised that the team would learn from the mistakes and try
+again.
+
+Less than a year later, on 18 July 1980, SLV-3 flew again.
+This time it worked perfectly and placed the Rohini
+satellite into orbit. India became one of only a handful of
+countries able to launch a satellite with its own rocket.
+And this time, Dhawan asked Kalam to face the press and
+share the success.
+
+Kalam often told this story to students. He said that when
+there is success, a good leader gives the credit to the
+team, and when there is failure, the leader takes the blame.
+Remember this when you lead a project, a club or a team in
+college. People will give their best when they know you will
+stand by them.
+
+PART 7: SATELLITES THAT CONNECT INDIA
+
+In 1983 India began to use the INSAT series of satellites.
+INSAT stands for the Indian National Satellite System. These
+satellites did three jobs at the same time. They carried
+television signals, they connected telephone lines, and they
+watched the weather.
+
+Before INSAT, many parts of India could not watch national
+television at all. After INSAT, Doordarshan reached almost
+every corner of the country. Live cricket matches, news and
+educational programmes could now be watched from Kashmir to
+Kanyakumari at the same moment.
+
+Many things you use every day depend on communication
+satellites. Bank ATMs in remote areas, direct-to-home
+television dishes on village rooftops, and emergency phones
+in disaster zones often work through satellites. When a
+lorry driver checks the route or a ship talks to the coast,
+satellites are often helping quietly in the background.
+
+The weather instruments on INSAT changed how India forecasts
+the monsoon. For a farming country, knowing when the rains
+will come is not a small matter. A good forecast decides
+when to sow seeds, when to harvest and how to store water.
+
+PART 8: THE FIRST INDIAN IN SPACE
+
+On 3 April 1984, Squadron Leader Rakesh Sharma of the Indian
+Air Force became the first Indian to travel to space. He
+flew on the Soviet spacecraft Soyuz T-11 and spent about
+eight days on the Salyut 7 space station.
+
+During a live conversation from space, Prime Minister Indira
+Gandhi asked him how India looked from up there. Rakesh
+Sharma replied with a line from a famous poem by Muhammad
+Iqbal: Saare Jahan Se Achha. Better than the whole world.
+The whole country was filled with pride.
+
+Rakesh Sharma later said that from space he could not see
+any borders between countries. He saw one beautiful planet.
+Many astronauts say the same thing. Looking at the Earth
+from space makes people feel that we are all passengers on
+the same small ship.
+
+India also remembers Kalpana Chawla, who was born in Karnal
+in Haryana and later became a NASA astronaut. She flew to
+space twice and died in the Columbia accident in 2003.
+Sunita Williams, whose father came from Gujarat, has spent
+many months on the International Space Station. Both have
+inspired millions of Indian girls to dream of space.
+
+PART 9: BIGGER ROCKETS
+
+SLV-3 was small. It could carry only about 40 kilograms to a
+low orbit. To launch real working satellites, India needed
+much bigger rockets. The next rocket was the ASLV, the
+Augmented Satellite Launch Vehicle. Its first two flights,
+in 1987 and 1988, both failed.
+
+Imagine how the engineers felt. Two failures in a row, in
+front of the whole nation. Newspapers asked whether India
+should stop wasting money on rockets. The team did not give
+up. They studied every piece of data, found the problems and
+fixed them. In 1992 the ASLV finally succeeded.
+
+Meanwhile, ISRO was designing a much more powerful rocket
+called the PSLV, the Polar Satellite Launch Vehicle. Its
+first flight in September 1993 also failed because of a
+software error. Once again the engineers went back to work.
+In October 1994 the PSLV flew successfully.
+
+After that, the PSLV became one of the most reliable rockets
+in the world. Engineers lovingly call it the workhorse of
+ISRO. It has launched dozens of Indian satellites,
+Chandrayaan-1, Mangalyaan and Aditya-L1. Satellites from
+many countries have travelled to space on the PSLV.
+
+On 15 February 2017, a single PSLV rocket launched 104
+satellites in one flight. Most of them were small satellites
+from other countries, including many from the United States.
+It was a world record at that time. Engineers had to plan
+carefully so that the satellites did not bump into each
+other when they were released one after another.
+
+Why do other countries choose Indian rockets? Because ISRO
+is known for reliability and low cost. Indian engineers have
+learned to design simple, sturdy systems and to avoid waste.
+Launching satellites for other countries also earns money
+that helps to fund India's own missions.
+
+PART 10: THE CRYOGENIC ENGINE
+
+To send heavy communication satellites far from the Earth, a
+rocket needs a very powerful upper stage. The best engines
+for this burn liquid hydrogen and liquid oxygen at extremely
+low temperatures. These are called cryogenic engines. Liquid
+hydrogen has to be kept at about minus 253 degrees Celsius.
+
+In the early 1990s India signed an agreement with Russia to
+buy cryogenic engines and the technology to make them. But
+other powerful countries objected and put pressure on
+Russia. In the end Russia supplied a few ready-made engines,
+but not the technology. India was told, in effect, that it
+could not have this knowledge.
+
+ISRO decided that India would build its own cryogenic
+engine, however long it took. It was one of the hardest
+engineering problems our scientists ever faced. Materials
+crack at such low temperatures, pumps spin at tens of
+thousands of rotations per minute, and the smallest leak can
+cause an explosion.
+
+The first flight of the GSLV rocket with an Indian cryogenic
+stage, in April 2010, failed. Engineers went back to their
+laboratories once again. On 5 January 2014, the GSLV flew
+with the Indian cryogenic engine and worked perfectly. Grown
+men and women in the control room cried with joy. Twenty
+years of struggle had finally paid off.
+
+This story shows that being denied something can make you
+stronger. If India had simply bought the technology, our
+engineers might never have learned to master it. Today India
+builds its own cryogenic engines and uses them in its
+heaviest rocket.
+
+That heaviest rocket is the LVM3, which was earlier called
+GSLV Mark III. It launched Chandrayaan-2 and Chandrayaan-3.
+In 2022 and 2023 it also launched two batches of 36
+satellites each for the OneWeb internet company. LVM3 is
+also being prepared to carry Indian astronauts into space.
+
+PART 11: EYES ON THE EARTH
+
+Some satellites look outward at the stars, but many of the
+most useful satellites look down at the Earth. These are
+called remote sensing satellites. In 1988 India launched
+IRS-1A, its first operational remote sensing satellite.
+Today India has one of the largest groups of Earth
+observation satellites in the world.
+
+How does this help an ordinary person? Satellites can tell
+how healthy a crop is by looking at the colour of the
+fields. They can estimate how much wheat or rice the country
+will produce before the harvest. This helps the government
+plan food stocks and avoid shortages.
+
+Satellites also help to find groundwater. By studying rocks,
+soil and land shapes from space, scientists prepare maps
+that show where wells are likely to find water. Thousands of
+villages have used such maps to dig wells in the right
+places.
+
+Fishermen along our coasts receive messages called Potential
+Fishing Zone advisories. Satellites measure the temperature
+and colour of the sea, which shows where fish are likely to
+gather. With this information, fishermen spend less fuel
+searching and come home with better catches.
+
+Forest officers use satellite pictures to watch forest cover
+and catch illegal tree cutting. City planners use them to
+plan roads, drains and new housing. Cartosat satellites take
+very sharp pictures that are used to make detailed maps of
+towns and villages.
+
+ISRO also runs an online map service called Bhuvan. Anyone
+can open it in a web browser and explore satellite images of
+India. Students can use it for school projects on rivers,
+forests, cities and farms. Try it at home and look for your
+own town.
+
+PART 12: SAVING LIVES DURING DISASTERS
+
+That belief shaped everything that followed. Satellites were
+built to forecast cyclones, to carry television to villages,
+and to help farmers know when the rains would come. When a
+cyclone approaches the coast of Odisha today, early warnings
+from satellite data help move lakhs of people to safety in
+time.
+
+It was not always like this. In 1999 a super cyclone struck
+Odisha and killed about ten thousand people. Warnings were
+weak and many people did not know how dangerous the storm
+was. That tragedy pushed the country to improve its
+forecasting and its disaster response.
+
+In October 2013, Cyclone Phailin, one of the strongest
+storms in many years, hit the same coast. This time
+satellites tracked it for days. Officials knew where and
+when it would land. Around one million people were moved to
+shelters in time, and the number of deaths was kept to a few
+dozen.
+
+In 2019 Cyclone Fani struck Odisha with great force. Again,
+early warnings helped move more than a million people to
+safety. The United Nations praised India for its
+preparation. Satellite data, good planning and thousands of
+local workers together saved countless lives.
+
+Satellites help in other disasters too. During floods, radar
+satellites can see through clouds and show which villages
+are under water. After an earthquake or a landslide,
+satellite pictures help rescue teams decide where to go
+first. Space technology turns into food packets, boats and
+doctors reaching the right place at the right time.
+
+PART 13: INDIA'S OWN GPS
+
+When you open a map on your phone, it uses signals from
+navigation satellites to find your location. The most famous
+system is the American GPS. But depending on another country
+for such an important service can be risky, especially
+during an emergency or a conflict.
+
+So India built its own regional navigation system called
+NavIC, which stands for Navigation with Indian
+Constellation. It uses a group of satellites that cover
+India and the region around it, up to about 1,500 kilometres
+beyond our borders.
+
+NavIC is used to track trucks, trains and fishing boats.
+Fishermen can carry devices that show their position and
+receive warnings about storms at sea. Many new mobile phones
+sold in India can also receive NavIC signals along with GPS.
+
+PART 14: CHANDRAYAAN-1 AND WATER ON THE MOON
+
+For many years ISRO focused on satellites that help people
+on Earth. But by the 2000s our scientists were ready for a
+new challenge: exploring other worlds. India's first mission
+to the Moon was Chandrayaan-1. The word Chandrayaan means
+Moon vehicle in Sanskrit.
+
+Chandrayaan-1 was launched on a PSLV rocket on 22 October
+2008. It went into orbit around the Moon and carried eleven
+scientific instruments, some from India and some from other
+countries, including NASA and the European Space Agency.
+
+On 14 November 2008, a small part of the spacecraft called
+the Moon Impact Probe was released. It crashed on purpose
+near the south pole of the Moon, studying the thin lunar
+atmosphere on the way down. The probe carried a painting of
+the Indian flag, so a symbol of India reached the Moon's
+surface.
+
+The biggest discovery of Chandrayaan-1 was evidence of water
+molecules on the surface of the Moon. For decades many
+scientists believed the Moon was completely dry. Data from
+Chandrayaan-1 helped to change that belief. Water on the
+Moon could one day help astronauts live and work there.
+
+The mission was planned for two years but communication was
+lost after about ten months. Even so, it achieved most of
+its goals. Scientists around the world still use its data. A
+first attempt does not need to be perfect to be a success.
+
+PART 15: MANGALYAAN, THE MISSION TO MARS
+
+In 2014 India sent Mangalyaan to Mars and reached Mars orbit
+on the very first attempt. The mission cost less than many
+Hollywood films. It showed that careful planning and frugal
+engineering can achieve what others spend many times more to
+do.
+
+The official name of Mangalyaan is the Mars Orbiter Mission.
+It was launched on 5 November 2013 on a PSLV rocket. The
+PSLV was not powerful enough to send the spacecraft straight
+to Mars, so engineers used a clever plan. They raised the
+orbit around the Earth step by step and then gave it a final
+push towards Mars.
+
+The journey took about ten months and covered hundreds of
+millions of kilometres. On 24 September 2014, the spacecraft
+fired its main engine, which had been sleeping for months,
+and slowed down just enough to be captured by the gravity of
+Mars. India became the first country in the world to reach
+Mars orbit on its very first try.
+
+The total cost of the mission was about 450 crore rupees.
+People often compare this with the Hollywood film Gravity,
+which cost more to make than India spent on reaching Mars.
+ISRO kept costs low by reusing proven designs, building a
+small spacecraft and testing carefully on the ground.
+
+A photograph from the control room became famous around the
+world. It showed women scientists in colourful saris, with
+flowers in their hair, celebrating the success. Many women
+engineers and scientists played key roles in the mission.
+That picture changed many people's idea of what a scientist
+looks like.
+
+Mangalyaan was planned to work for six months, but it kept
+working for about eight years. It sent back thousands of
+pictures of Mars, including views of its moons and huge dust
+storms. Contact was finally lost in 2022. The mission was
+also shown on the back of the two thousand rupee note.
+
+PART 16: CHANDRAYAAN-2 AND THE HARD LANDING
+
+Orbiting the Moon is difficult, but landing on it is much
+harder. There is no air on the Moon, so a parachute is
+useless. The lander must use its engines to slow down from
+very high speed to almost zero, all by itself, because radio
+signals take time to travel and there is no chance to steer
+it by hand.
+
+Chandrayaan-2 was launched on 22 July 2019. It had three
+parts: an orbiter to circle the Moon, a lander called
+Vikram, named after Vikram Sarabhai, and a small rover
+called Pragyan, which means wisdom. The mission director,
+Ritu Karidhal, and the project director, M Vanitha, were
+both women.
+
+In the early hours of 7 September 2019, the whole country
+stayed awake to watch the landing. Vikram descended smoothly
+at first. Then, only about two kilometres above the surface,
+something went wrong. Contact was lost, and later we learned
+that the lander had crashed.
+
+The chairman of ISRO, Dr K Sivan, was overcome with emotion.
+The Prime Minister hugged him, and the picture was seen
+across the country. But the people of India did not mock the
+scientists. Instead, they sent messages of support. Many
+said, we are proud of you, try again.
+
+Chandrayaan-2 was not a complete failure. The orbiter
+reached the Moon safely and is still circling it. It carries
+one of the sharpest cameras ever sent to the Moon, and it
+continues to send valuable data. The lessons from the crash
+were studied in great detail and used to design the next
+lander.
+
+PART 17: CHANDRAYAAN-3 AND THE SOUTH POLE
+
+In August 2023, Chandrayaan-3 landed near the south pole of
+the Moon. No country had landed a spacecraft in that region
+before. The rover Pragyan drove across the surface, studied
+the soil, and sent its findings back to scientists in
+Bengaluru. Millions of people across India watched the
+landing live and cheered together.
+
+Chandrayaan-3 was launched on 14 July 2023 on the LVM3
+rocket. This time engineers made the lander much stronger.
+They gave it stronger legs, more fuel, a larger landing area
+and smarter software that could handle problems on its own.
+Their approach was simple: plan for failure so that you can
+succeed.
+
+The landing took place on 23 August 2023, at about six in
+the evening Indian time. Schools stayed open late so that
+students could watch. When the lander touched down safely,
+the control room erupted in cheers. India became the fourth
+country to land softly on the Moon, after the Soviet Union,
+the United States and China.
+
+The landing site was named Shiv Shakti Point. The government
+also declared 23 August as National Space Day, to be
+celebrated every year. Perhaps some of you will be
+celebrating it as scientists in the future.
+
+The rover Pragyan rolled down a ramp and drove about one
+hundred metres over the next days. Its instruments confirmed
+the presence of sulphur in the lunar soil near the south
+pole, along with elements such as aluminium, calcium, iron
+and oxygen. The lander also measured the temperature of the
+soil and detected small movements of the ground.
+
+Near the end of the mission, engineers gave the Vikram
+lander a surprise command. It fired its engines, rose about
+forty centimetres into the air and landed again a short
+distance away. This small hop tested a skill that will be
+needed when future missions want to bring samples back from
+the Moon.
+
+Why is the south pole of the Moon so interesting? Some
+craters there never receive sunlight and are extremely cold.
+Scientists believe they may hold ice. Water ice could
+provide drinking water, oxygen to breathe and even rocket
+fuel for future explorers. That makes the south pole a key
+destination for every space agency.
+
+PART 18: ADITYA-L1 AND THE SUN
+
+Soon after, Aditya-L1 was launched to study the Sun from a
+special point in space where the pull of the Sun and the
+Earth balance each other. From there it can watch the Sun
+without being blocked by the Earth, and help us understand
+solar storms that can disturb satellites and power grids.
+
+Aditya-L1 was launched on 2 September 2023, just ten days
+after the Moon landing. Aditya is another name for the Sun.
+L1 stands for the first Lagrange point, which is about one
+and a half million kilometres from the Earth, in the
+direction of the Sun. That is about four times farther than
+the Moon.
+
+The spacecraft reached its orbit around L1 on 6 January
+2024. It carries seven instruments. Some look directly at
+the Sun, including a special telescope that blocks the
+bright disc of the Sun so that it can study the faint outer
+layer called the corona. Others measure the particles and
+magnetic fields flowing past the spacecraft.
+
+Why study the Sun? The Sun sometimes throws out huge clouds
+of charged particles. When these reach the Earth, they can
+damage satellites, disturb radio communication and GPS, and
+even cause power cuts. If we understand the Sun better, we
+can warn satellite operators and power companies before a
+big solar storm arrives.
+
+PART 19: INDIANS IN SPACE AGAIN
+
+For a long time India sent robots and instruments into space
+but not people. That is changing. ISRO is working on
+Gaganyaan, a mission to send Indian astronauts into orbit on
+an Indian rocket. The word Gaganyaan means sky vehicle.
+
+In February 2024 the names of the four astronauts selected
+for Gaganyaan were announced. They are pilots of the Indian
+Air Force: Prasanth Balakrishnan Nair, Ajit Krishnan, Angad
+Pratap and Shubhanshu Shukla. They trained in Russia and in
+India for many years.
+
+In October 2023 ISRO tested the crew escape system of
+Gaganyaan. If anything goes wrong during launch, this system
+must pull the crew capsule away from the rocket and bring it
+safely down by parachute into the sea. Keeping astronauts
+safe is the most important part of any human space mission.
+
+In June 2025, Group Captain Shubhanshu Shukla flew to the
+International Space Station on the Axiom-4 mission. He
+became the first Indian to visit the space station and only
+the second Indian to go to space, forty-one years after
+Rakesh Sharma. On the station he carried out experiments
+designed by Indian scientists, including studies on growing
+seeds in space.
+
+There was another important step in January 2025. In a
+mission called SpaDeX, two Indian satellites found each
+other in orbit and joined together, which is called docking.
+India became the fourth country to achieve docking in space.
+This skill is needed to build space stations and to assemble
+large spacecraft in orbit.
+
+ISRO has big plans for the future. India hopes to build its
+own space station, the Bharatiya Antariksh Station, by
+around 2035. And the country has set a goal of landing an
+Indian astronaut on the Moon by 2040. Some of the people who
+will make that happen may be sitting in this room.
+
+PART 20: SPACE FOR EVERYONE
+
+For most of its history, space in India meant ISRO. In 2020
+the government opened the space sector to private companies.
+A new body called IN-SPACe was set up to help private
+companies use ISRO's facilities, test their rockets and get
+permission to launch.
+
+Within a few years, hundreds of space startups appeared
+across India. In November 2022, a company from Hyderabad
+called Skyroot Aerospace launched Vikram-S, the first rocket
+built by a private Indian company. It was named after Vikram
+Sarabhai.
+
+In May 2024, a Chennai startup called Agnikul Cosmos
+launched its rocket from its own small launch pad at
+Sriharikota. The engine of this rocket was 3D printed as a
+single piece. Other companies build small satellites,
+cameras that can see many colours invisible to the human
+eye, and software to study satellite pictures.
+
+Space is also opening up to students. Colleges and even some
+schools have built small satellites, often as small as a
+shoebox, and ISRO has launched several of them. If your
+college has a satellite club or a rocketry club, join it.
+Building something real teaches you more than any textbook.
+
+PART 21: WORKING WITH THE WORLD
+
+Space is too big for any one country. India works with many
+countries and space agencies. One of the most important
+joint missions is NISAR, a radar satellite built together by
+NASA and ISRO. It was launched from Sriharikota in July 2025
+on a GSLV rocket.
+
+NISAR scans almost all the land and ice on Earth every
+twelve days. It can measure tiny movements of the ground, so
+it helps scientists study earthquakes, volcanoes,
+landslides, melting glaciers and the health of forests and
+crops. Its data is shared freely with scientists around the
+world.
+
+India also helps its neighbours. In 2017 ISRO launched the
+South Asia Satellite to provide communication and weather
+services to several countries in our region. Space can build
+friendships between nations, not just competition.
+
+PART 22: KEEPING SPACE CLEAN
+
+There is a problem we must talk about. Around the Earth
+there are thousands of pieces of space junk: dead
+satellites, old rocket parts and tiny fragments from
+collisions. They travel at very high speeds. Even a small
+piece can damage a working satellite.
+
+ISRO watches the objects near its satellites and sometimes
+moves a satellite to avoid a collision. India has also set a
+goal of debris-free space missions, which means that our
+future missions should not leave junk behind in orbit. Old
+satellites must be moved away safely at the end of their
+lives.
+
+Think of space as a shared highway. If everyone throws
+rubbish on the road, soon no one can drive safely. Your
+generation will have to solve this problem, with new ideas
+for tracking, cleaning and recycling in space.
+
+PART 23: LESSONS FOR STUDENTS
+
+What is the lesson for you as students? Big goals are
+reached through small, patient steps. Every rocket that flew
+was first a drawing in a notebook, then a failed test, then
+a better test. Our scientists failed many times, learned
+from each failure, and tried again.
+
+Remember the list of failures we heard today. SLV-3 failed
+in 1979. ASLV failed twice. PSLV failed on its first flight.
+The first Indian cryogenic stage failed. The Chandrayaan-2
+lander crashed. Every single one of these failures came
+before a famous success. Failure is not the opposite of
+success. It is part of the road to success.
+
+Science also needs teamwork. A launch needs engineers,
+programmers, technicians, cooks in the canteen and drivers
+who bring the parts on time. No single person reaches orbit
+alone. When you work on a project in college, respect every
+member of your team.
+
+Good leaders protect their teams. Think of Satish Dhawan
+standing in front of the press after the SLV-3 failure, and
+then letting Kalam enjoy the success. When you lead a team
+one day, share the credit and carry the blame.
+
+Do not be ashamed of starting small. Thumba began in a
+church. APPLE was tested on a bullock cart. Mangalyaan was
+built on a small budget. Use what you have, think carefully
+and keep improving. Frugal does not mean cheap. It means
+smart.
+
+Stay curious. Ask questions in class even if you think they
+are silly. Many great discoveries began with a simple
+question, like why the sky is blue or whether the Moon has
+water. Read widely, not just your syllabus. Watch launches,
+visit planetaria and science museums, and talk to people who
+work in science.
+
+PART 24: CAREERS IN SPACE
+
+Many students ask me how they can work in the space sector.
+The good news is that space needs almost every kind of
+skill. Of course it needs aerospace, mechanical, electrical
+and electronics engineers. But it also needs computer
+scientists, physicists, chemists, mathematicians and
+material scientists.
+
+Software is at the heart of every mission. Rockets are
+guided by computer programs, satellites are controlled by
+software, and huge amounts of satellite data are studied
+with data science and artificial intelligence. If you enjoy
+programming, you can build tools that turn satellite
+pictures into maps, crop reports or flood warnings.
+
+Space also needs doctors to study how the human body changes
+in space, lawyers who understand space law, economists,
+designers, writers and teachers who can explain science to
+the public. You do not have to be a rocket scientist to work
+on rockets.
+
+ISRO recruits engineers and scientists through its own
+exams. The Indian Institute of Space Science and Technology
+in Thiruvananthapuram trains students specially for the
+space programme. And with the growth of private space
+companies, there are now many more jobs and internships than
+ever before.
+
+PART 25: CLOSING
+
+Finally, remember that technology is only worth building if
+it helps people. The same spirit that took us to the Moon
+also built UPI payments, digital railway tickets and online
+classes in small towns. Whatever you build, ask yourself one
+question: whose life will this make better? If you keep
+asking that question, India's best years in science are
+still ahead of us.
+
+Sixty years ago, a small team carried rocket parts on a
+bicycle to a church by the sea. Today India lands on the
+Moon, studies the Sun and sends its astronauts to space. The
+next chapter of this story has not been written yet. Perhaps
+you will write it. Thank you, and keep looking up.
+
+PART 26: QUESTIONS FROM STUDENTS
+
+After the talk, students asked many questions. Here are some
+of them, with the answers that were given.
+
+Question: How does a rocket actually work? Answer: A rocket
+works on Newton's third law of motion. For every action
+there is an equal and opposite reaction. The engine burns
+fuel and throws hot gas out of the bottom at very high
+speed. The gas pushes down, and the rocket is pushed up. A
+rocket does not need air to push against, which is why it
+works in space.
+
+Question: Why do rockets have stages? Answer: A rocket
+carries a lot of heavy fuel tanks. Once the fuel in a tank
+is used up, the empty tank is just dead weight. So rockets
+are built in stages, and each stage falls away when its fuel
+is finished. The rocket becomes lighter and lighter as it
+climbs, and the remaining engines can push it faster.
+
+Question: What fuel do Indian rockets use? Answer: There are
+three main types. Solid fuel is like a giant firecracker;
+once lit, it burns until it finishes. Liquid fuel engines
+can be throttled, stopped and restarted. Cryogenic engines
+use super-cold liquid hydrogen and liquid oxygen and give
+the most push for each kilogram of fuel. The PSLV uses solid
+and liquid stages one after another.
+
+Question: What is the Vikas engine? Answer: Vikas is the
+liquid fuel engine used in the PSLV, the GSLV and the LVM3.
+It was developed by ISRO in the 1970s and 1980s with help
+from French engineers. Its name comes from the name of
+VIKram Ambalal Sarabhai. Many students do not know that the
+engine itself carries his name.
+
+Question: Why doesn't a satellite fall down? Answer:
+Actually, it is falling all the time. But it is also moving
+sideways very fast, at about eight kilometres every second
+in a low orbit. As it falls towards the Earth, the curved
+surface of the Earth falls away beneath it. So it keeps
+falling around the Earth instead of into it. That is what an
+orbit is.
+
+Question: How fast does the space station go around the
+Earth? Answer: The International Space Station goes around
+the Earth once in about ninety minutes. That means the
+astronauts on board see about sixteen sunrises and sixteen
+sunsets every day. They follow the clock of the Earth below
+and close their windows to sleep.
+
+Question: What is a geostationary orbit? Answer: If a
+satellite is placed about 36,000 kilometres above the
+equator, it takes exactly one day to go around the Earth.
+Since the Earth also turns once a day, the satellite seems
+to stay fixed over one spot. That is why your television
+dish can point to the same place in the sky all the time.
+Most INSAT and GSAT satellites live in this orbit.
+
+Question: What is a polar orbit? Answer: A polar orbit
+passes over the north and south poles. As the Earth turns
+underneath, the satellite sees a new strip of land on each
+pass and covers the whole planet in a few days. Many remote
+sensing satellites use a special polar orbit called a sun-
+synchronous orbit, so they pass over each place at the same
+local time every day with the same lighting.
+
+Question: Why are rockets launched towards the east? Answer:
+The Earth spins from west to east. Near the equator the
+ground moves at more than 1,600 kilometres per hour. When a
+rocket is launched towards the east, it gets this speed for
+free. That saves fuel. Sriharikota is on the east coast, so
+the rocket can fly over the Bay of Bengal, far away from
+towns.
+
+Question: How do scientists talk to a spacecraft so far
+away? Answer: They use huge dish antennas. India has its own
+Deep Space Network at Byalalu, near Bengaluru, with a 32
+metre dish. It was built for Chandrayaan-1 and has been used
+for Mangalyaan and other missions. Mission control centres
+in Bengaluru track satellites and send commands day and
+night.
+
+Question: Is there a delay when talking to Mars? Answer:
+Yes. Radio signals travel at the speed of light, but Mars is
+so far away that a signal takes between about three and
+twenty-two minutes to reach it, depending on where the
+planets are. That is why Mangalyaan had to be smart. It had
+to handle many situations on its own without waiting for
+instructions from the Earth.
+
+Question: Can I see a satellite with my own eyes? Answer:
+Yes, often you can. Just after sunset or before sunrise,
+look for a small steady light moving slowly across the sky
+without blinking. That is usually a satellite reflecting
+sunlight. The space station is the brightest of all. There
+are free apps and websites that tell you when it will pass
+over your city.
+
+Question: How do astronauts eat and sleep in space? Answer:
+In orbit everything floats, so food is packed in special
+pouches and drinks are taken through straws. Crumbs are
+dangerous because they can float into equipment. Astronauts
+sleep in sleeping bags tied to the wall. For Gaganyaan,
+Indian food scientists have developed special Indian meals
+that can be stored for a long time.
+
+Question: What is a sounding rocket? Answer: A sounding
+rocket goes up, makes measurements for a few minutes and
+comes back down. It does not go into orbit. The first rocket
+launched from Thumba in 1963 was a sounding rocket. ISRO
+still uses sounding rockets, called the Rohini series, to
+study the upper atmosphere.
+
+Question: What is a countdown and why does it take so long?
+Answer: The countdown is a long checklist that runs for many
+hours before a launch. Engineers fill the fuel tanks, check
+every valve and computer, watch the weather and confirm that
+the sky and the sea are clear. If anything looks wrong, they
+stop the count. A delayed launch is always better than a
+failed one.
+
+Question: What happens to the parts of the rocket that fall
+away? Answer: The lower stages of most rockets fall into the
+sea in areas that are announced to ships and aircraft
+beforehand. Upper stages may stay in orbit for some time.
+ISRO now tries to lower these old stages so that they burn
+up in the atmosphere and do not become space junk.
+
+Question: Do I need to be very good at mathematics to work
+in space? Answer: Mathematics helps a lot, especially in
+engineering and physics. But do not be afraid if you find it
+hard today. Many great engineers struggled with mathematics
+in school and became good at it through practice. The most
+important things are curiosity, patience and the habit of
+never giving up on a difficult problem.
+
+Question: What was the most exciting moment in India's space
+history? Answer: There are many, and different people will
+choose different ones. For some it was Rakesh Sharma saying
+Saare Jahan Se Achha. For others it was Mangalyaan reaching
+Mars on the first try, or the evening when Chandrayaan-3
+touched down near the south pole of the Moon. Perhaps the
+most exciting moment has not happened yet.
+
+Question: What should I do this week if I am interested in
+space? Answer: Visit the ISRO website and read about one
+mission in detail. Open Bhuvan and look at your town from
+space. Go outside after sunset and look for a moving
+satellite. Start a small notebook of questions. And most of
+all, talk to your friends about what you learn. Every
+scientist started exactly where you are now.
+
+Question: What is the difference between ISRO and NASA?
+Answer: Both are national space agencies. NASA belongs to
+the United States and was formed in 1958. ISRO belongs to
+India and was formed in 1969. NASA has a much bigger budget,
+while ISRO is famous for doing a lot with a small budget.
+The two agencies often work together, for example on
+Chandrayaan-1 and on the NISAR satellite.
+
+Question: Why are there so many failures in rocket science?
+Answer: A rocket has many thousands of parts, and almost all
+of them must work perfectly at the same time, under extreme
+heat, cold, shaking and speed. A tiny mistake in one wire or
+one line of software can end a mission. That is why
+engineers test everything again and again on the ground, and
+why they study every failure so carefully.
+
+Question: Will humans ever live on the Moon or Mars? Answer:
+Many space agencies, including ISRO, are working towards it.
+First we need to learn how to protect people from radiation,
+how to grow food, how to make water and oxygen from local
+materials and how to build shelters. These are huge
+challenges, but every mission teaches us something new. Your
+generation may see the first long-term bases on the Moon.
+
+Question: How can girls get into space science? Answer:
+Exactly the same way as anyone else: by studying, asking
+questions and building things. Today many of ISRO's senior
+scientists and mission leaders are women. Think of the women
+who led Mangalyaan and Chandrayaan-2. Space science needs
+the best minds, and talent has nothing to do with whether
+you are a boy or a girl.

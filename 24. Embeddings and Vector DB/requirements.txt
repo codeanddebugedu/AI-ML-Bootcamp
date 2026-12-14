@@ -1,0 +1,16 @@
+langchain
+langchain-openai
+python-dotenv
+langchain-text-splitters
+langchain-pymupdf4llm
+beautifulsoup4
+requests
+arxiv
+wikipedia-api
+langchain-ollama
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-community
+langchain-chroma
+ipykernel
