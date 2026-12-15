@@ -1,0 +1,34 @@
+# ============================================================
+#  requirements.txt: everything for the course so far
+#  Install with:   pip install -r requirements.txt
+#  Tested with Python 3.12 in December 2026.
+# ============================================================
+
+# --- Core LangChain ---
+langchain                    # tested 1.6.0
+langchain-core               # tested 1.9.4
+langchain-classic            # tested 1.1.0  (create_retrieval_chain, create_stuff_documents_chain)
+langchain-text-splitters
+
+# --- Model providers ---
+langchain-openai             # tested 1.8.8  (ChatOpenAI, OpenAIEmbeddings)
+langchain-ollama             # tested 1.2.0  (ChatOllama, OllamaEmbeddings)
+langchain-huggingface        # free embeddings
+sentence-transformers
+
+# --- Vector stores ---
+faiss-cpu                    # tested 1.16.1
+langchain-community          # tested 0.4.2  (only for the FAISS class)
+langchain-chroma
+
+# --- Loading data ---
+langchain-pymupdf4llm
+beautifulsoup4
+requests
+arxiv
+wikipedia-api
+
+# --- Keys, notebooks and the web app ---
+python-dotenv
+ipykernel
+streamlit                    # tested 1.68.0  (NEW in lecture 26)
