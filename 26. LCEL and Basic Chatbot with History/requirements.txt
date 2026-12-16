@@ -1,0 +1,42 @@
+# ============================================================
+#  requirements.txt: everything for the course so far
+#  Install with:   pip install -r requirements.txt
+#  Tested with Python 3.12 in December 2026.
+# ============================================================
+
+# --- Core LangChain ---
+langchain                    # tested 1.6.0
+langchain-core               # tested 1.9.4
+langchain-classic            # tested 1.1.0  (create_retrieval_chain, create_stuff_documents_chain)
+langchain-text-splitters
+langgraph                    # tested 1.3.2  (InMemorySaver memory)  NEW in lecture 28
+
+# --- Model providers ---
+langchain-openai             # tested 1.8.8  (ChatOpenAI, OpenAIEmbeddings)
+langchain-ollama             # tested 1.2.0  (ChatOllama, OllamaEmbeddings)
+langchain-groq               # tested 1.2.1  (ChatGroq)  NEW in lecture 27
+langchain-huggingface        # free embeddings
+sentence-transformers
+
+# --- Vector stores ---
+faiss-cpu                    # tested 1.16.1
+langchain-community          # tested 0.4.2  (only for FAISS; this package is no longer maintained)
+langchain-chroma             # Chroma vector store (lecture 28)
+
+# --- Loading data ---
+langchain-pymupdf4llm
+beautifulsoup4
+requests
+arxiv
+wikipedia-api
+
+# --- Keys, notebooks and the web app ---
+python-dotenv
+ipykernel
+streamlit                    # tested 1.68.0
+
+# --- Serving the chain as an API (NEW in lecture 27) ---
+fastapi                      # tested 0.168.1
+uvicorn                      # runs the FastAPI server
+langserve[server]            # tested 0.3.3 (deprecated, used only in serve.py)
+# (requests, listed above, is also used by client.py)
