@@ -1,0 +1,11 @@
+# 1. Rename this file to  .env   (just .env, nothing before the dot)
+# 2. Paste your own keys. Never share this file.
+
+# Needed: platform.openai.com -> API keys
+OPENAI_API_KEY="sk-proj-your_key_here"
+
+# Optional, only for the Gemini cells: aistudio.google.com -> Get API key
+GOOGLE_API_KEY=""
+
+# Optional, only for the Groq cells: console.groq.com -> API Keys
+GROQ_API_KEY=""

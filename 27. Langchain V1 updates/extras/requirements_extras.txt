@@ -1,0 +1,5 @@
+# Only needed for the extras folder.
+#   with uv :  uv add -r extras/requirements_extras.txt
+#   with pip:  pip install -r extras/requirements_extras.txt
+streamlit                 # tested 1.69.0
+requests                  # used by the real weather tool

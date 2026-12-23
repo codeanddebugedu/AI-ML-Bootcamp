@@ -1,0 +1,12 @@
+# Packages for the "LangChain V1" project.
+#   with uv :  uv add -r requirements.txt
+#   with pip:  pip install -r requirements.txt
+# Tested together on Python 3.13 in December 2026.
+
+langchain                 # tested 1.7.1
+langgraph                 # tested 1.3.5   (memory: InMemorySaver)
+langchain-openai          # tested 1.8.11
+langchain-google-genai    # tested 4.6.1   (Gemini, optional lesson)
+langchain-groq            # tested 1.2.1   (Groq, optional lesson)
+python-dotenv             # reads the .env file
+ipykernel                 # runs notebooks in VS Code
