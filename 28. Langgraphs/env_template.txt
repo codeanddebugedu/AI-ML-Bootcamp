@@ -1,0 +1,15 @@
+# 1) Copy this file and name the copy:  .env
+# 2) Put your own keys in it. Never share this file or upload it to GitHub.
+
+# Needed for notebook 03 and after        https://platform.openai.com/api-keys
+OPENAI_API_KEY="your-openai-key"
+
+# Needed only for notebook 06 (free)      https://www.tavily.com
+TAVILY_API_KEY="your-tavily-key"
+
+# Needed only for step 10 (free)          https://smith.langchain.com
+# Until you have a key, keep LANGSMITH_TRACING as "false".
+LANGSMITH_TRACING="false"
+LANGSMITH_API_KEY="your-langsmith-key"
+LANGSMITH_AGENT_ID="genai-app-openai"
+LANGSMITH_AGENT_ENVIRONMENT="local"

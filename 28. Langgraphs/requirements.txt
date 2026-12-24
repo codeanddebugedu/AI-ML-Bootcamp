@@ -1,0 +1,11 @@
+# Building AI Agents With LangGraph
+# The numbers are the versions these files were tested with (December 2026).
+
+langgraph==1.3.6              # build graphs
+langchain[mcp]==1.7.1         # create_agent, init_chat_model and MCP support
+langchain-openai==1.8.11      # OpenAI models
+langchain-tavily==0.2.18      # web search (notebook 06)
+langgraph-cli[inmem]==0.5.2   # the "langgraph dev" command (step 10)
+fastmcp==4.2.11               # build MCP servers (step 11)
+python-dotenv                 # reads the .env file
+ipykernel                     # runs notebooks in VS Code
