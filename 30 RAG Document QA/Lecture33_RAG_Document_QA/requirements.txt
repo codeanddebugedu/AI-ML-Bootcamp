@@ -1,0 +1,12 @@
+# RAG Document Q&A With Groq
+# The numbers are the versions these files were tested with (December 2026).
+
+streamlit==1.69.0                  # makes the web page
+langchain-core==1.9.8              # documents, prompts, vector store
+langchain-text-splitters==1.2.0    # cuts text into chunks
+langchain-groq==1.2.1              # Groq writes the answers
+langchain-openai==1.8.11           # OpenAI makes the vectors
+langchain-ollama==1.2.0            # free vectors (step 6)
+numpy                              # maths for the vector search
+pypdf==7.4.2                       # reads PDF files
+python-dotenv==1.2.5               # reads the .env file

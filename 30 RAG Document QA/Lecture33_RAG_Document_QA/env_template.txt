@@ -1,0 +1,9 @@
+# 1) Copy this file and name the copy:  .env
+# 2) Put your own keys in it. Never share this file or upload it to GitHub.
+
+# Groq writes the answers (free plan)          https://console.groq.com/keys
+GROQ_API_KEY="your-groq-key"
+
+# OpenAI makes the vectors (very cheap). Step 6 doesn't need it.
+# https://platform.openai.com/api-keys
+OPENAI_API_KEY="your-openai-key"

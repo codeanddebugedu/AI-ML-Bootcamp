@@ -1,0 +1,14 @@
+# Search Engine With Tools and Agents
+# The numbers are the versions these files were tested with (December 2026).
+
+langchain==1.7.1                   # create_agent, tools, middleware
+langchain-groq==1.2.1              # Groq runs the model
+langchain-tavily==0.2.18           # web search
+langchain-openai==1.8.11           # vectors for the college tool
+langchain-text-splitters==1.2.0    # cuts the PDFs into chunks
+arxiv==4.1.1                       # research papers
+requests                           # talks to Wikipedia
+pypdf==7.4.2                       # reads PDF files
+numpy                              # maths for the vector search
+streamlit==1.69.0                  # the web page
+python-dotenv==1.2.5               # reads the .env file

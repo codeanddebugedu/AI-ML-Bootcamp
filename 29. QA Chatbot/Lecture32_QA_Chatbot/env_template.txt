@@ -1,0 +1,11 @@
+# 1) Copy this file and name the copy:  .env
+# 2) Put your own keys in it. Never share this file or upload it to GitHub.
+
+# Used only by step 3. In step 4 you type the key on the page.
+OPENAI_API_KEY="your-openai-key"
+
+# Used in step 5 (tracking). Until you have a key, keep TRACING as "false".
+LANGSMITH_TRACING="false"
+LANGSMITH_API_KEY="your-langsmith-key"
+LANGSMITH_AGENT_ID="qa-chatbot"
+LANGSMITH_AGENT_ENVIRONMENT="local"

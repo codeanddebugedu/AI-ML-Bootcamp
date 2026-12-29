@@ -1,0 +1,9 @@
+# End to End Q&A Chatbot
+# The numbers are the versions these files were tested with (December 2026).
+
+streamlit==1.69.0            # makes the web page
+langchain==1.7.1             # connects the pieces
+langchain-openai==1.8.11     # OpenAI models
+langchain-ollama==1.2.0      # free models on your computer
+langsmith==0.18.3            # tracking
+python-dotenv==1.2.5         # reads the .env file

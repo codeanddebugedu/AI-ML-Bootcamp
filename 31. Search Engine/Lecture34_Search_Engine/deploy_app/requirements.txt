@@ -1,0 +1,6 @@
+langchain==1.7.1
+langchain-groq==1.2.1
+langchain-tavily==0.2.18
+arxiv==4.1.1
+requests
+streamlit==1.69.0
